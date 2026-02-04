@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+
+{% block title %}Acceso empleados · Orale un Café{% endblock %}
+
+{% block content %}
+<main class="auth">
+    <section class="auth-card">
+        <h1>Acceso de empleados</h1>
+        <p>Ingresa para gestionar inventario, ventas y corte de caja.</p>
+        {% if error %}
+        <div class="alert">{{ error }}</div>
+        {% endif %}
+        <form method="post" class="auth-form">
+            <label>
+                Usuario
+                <input type="text" name="username" placeholder="Usuario" required>
+            </label>
+            <label>
+                Clave
+                <input type="password" name="password" placeholder="Clave" required>
+            </label>
+            <button type="submit" class="btn-primary">Entrar</button>
+        </form>
+        <p class="auth-note">¿Problemas de acceso? Comunícate con el encargado.</p>
+    </section>
+</main>
+{% endblock %}

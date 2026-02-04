@@ -1,0 +1,346 @@
+{% extends 'base.html' %}
+
+{% block title %}Orale un Café · Combi Cafetera{% endblock %}
+
+{% block content %}
+<main>
+    <section class="hero">
+        <div class="hero-text">
+            <p class="eyebrow">Combi cafetera · Barrio y sazón</p>
+            <h1>Un café caliente servido desde nuestra combi más querida.</h1>
+            <p>Orale un Café es una cafetería local sobre ruedas: aroma intenso, pan recién hecho y música suave. Recorremos el barrio para acompañar tu mañana con bebidas cálidas y antojos dulces.</p>
+            <div class="hero-actions">
+                <a class="btn-primary" href="#menu">Ver menú</a>
+                <a class="btn-outline" href="#horarios">Dónde estamos</a>
+            </div>
+            <div class="hero-badges">
+                <div>
+                    <strong>07:30 – 21:30</strong>
+                    <span>Lun, Mar, Mié, Vie y Sáb</span>
+                </div>
+                <div>
+                    <strong>18:00 – 21:30</strong>
+                    <span>Domingo</span>
+                </div>
+                <div>
+                    <strong>+39</strong>
+                    <span>Bebidas del menú</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="sun"></div>
+            <div class="combi">
+                <div class="combi-window"></div>
+                <div class="combi-window small"></div>
+                <div class="combi-logo">Orale</div>
+                <div class="combi-wheel"></div>
+                <div class="combi-wheel second"></div>
+            </div>
+            <div class="steam">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu">
+        <div class="section-heading">
+            <h2>Menú de la combi</h2>
+            <p>Bebidas sin café, sodas italianas, tisanas y especialidades con café.</p>
+        </div>
+
+        <div class="menu-section">
+            <h3>Bebidas sin café</h3>
+            <div class="menu-grid">
+                <article>
+                    <h4>Taro 355 ml</h4>
+                    <p>Frappé de la casa sabor taro 355 ml.</p>
+                    <span>$69.00</span>
+                </article>
+                <article>
+                    <h4>Chocolate blanco 355 ml</h4>
+                    <p>Frappé de la casa sabor chocolate blanco 355 ml.</p>
+                    <span>$64.00</span>
+                </article>
+                <article>
+                    <h4>Cookies and cream 355 ml</h4>
+                    <p>Frappé de la casa sabor cookies and cream 355 ml.</p>
+                    <span>$64.00</span>
+                </article>
+                <article>
+                    <h4>Matcha 355 ml</h4>
+                    <p>Frappé de la casa sabor matcha 355 ml.</p>
+                    <span>$69.00</span>
+                </article>
+                <article>
+                    <h4>Chocoarándano 355 ml</h4>
+                    <p>Frappé de la casa sabor chocolate y arándano 355 ml.</p>
+                    <span>$70.00</span>
+                </article>
+                <article>
+                    <h4>Chocolate oscuro 355 ml</h4>
+                    <p>Frappé de la casa sabor chocolate oscuro 355 ml.</p>
+                    <span>$64.00</span>
+                </article>
+                <article>
+                    <h4>Té chai 355 ml</h4>
+                    <p>Té chai de la casa 355 ml.</p>
+                    <span>$73.00</span>
+                </article>
+                <article>
+                    <h4>Mazapán 355 ml</h4>
+                    <p>Frappé de la casa sabor mazapán 355 ml.</p>
+                    <span>$69.00</span>
+                </article>
+                <article>
+                    <h4>Red velvet 355 ml</h4>
+                    <p>Frappé de la casa sabor red velvet 355 ml.</p>
+                    <span>$75.00</span>
+                </article>
+            </div>
+        </div>
+
+        <div class="menu-section">
+            <h3>Sodas italianas</h3>
+            <div class="menu-grid">
+                <article>
+                    <h4>Soda italiana mora azul 355 ml</h4>
+                    <p>Soda italiana de la casa sabor mora azul 355 ml.</p>
+                    <span>$69.00</span>
+                </article>
+                <article>
+                    <h4>Soda italiana de frambuesa 355 ml</h4>
+                    <p>Soda italiana de la casa sabor frambuesa 355 ml.</p>
+                    <span>$69.00</span>
+                </article>
+                <article>
+                    <h4>Soda italiana maracuyá 355 ml</h4>
+                    <p>Soda italiana de la casa sabor maracuyá 355 ml.</p>
+                    <span>$69.00</span>
+                </article>
+                <article>
+                    <h4>Soda italiana curasao azul 355 ml</h4>
+                    <p>Soda italiana sabor curasao azul de la casa 355 ml.</p>
+                    <span>$69.00</span>
+                </article>
+                <article>
+                    <h4>Soda italiana manzana verde 355 ml</h4>
+                    <p>Soda italiana de la casa sabor manzana verde 355 ml.</p>
+                    <span>$69.00</span>
+                </article>
+            </div>
+        </div>
+
+        <div class="menu-section">
+            <h3>Tisanas</h3>
+            <div class="menu-grid">
+                <article>
+                    <h4>Tisana de coco mango 355 ml</h4>
+                    <p>Tisana de la casa sabor coco y mango 355 ml.</p>
+                    <span>$54.00</span>
+                </article>
+                <article>
+                    <h4>Tisana de frutos del bosque 355 ml</h4>
+                    <p>Tisana de la casa sabor frutos del bosque de temporada 355 ml.</p>
+                    <span>$54.00</span>
+                </article>
+                <article>
+                    <h4>Tisana de maracuyá 355 ml</h4>
+                    <p>Tisana de la casa sabor maracuyá 355 ml.</p>
+                    <span>$54.00</span>
+                </article>
+                <article>
+                    <h4>Tisana de piña encanelada 355 ml</h4>
+                    <p>Tisana de la casa sabor piña encanelada 355 ml.</p>
+                    <span>$54.00</span>
+                </article>
+                <article>
+                    <h4>Tisana guayaba en ponche 355 ml</h4>
+                    <p>Tisana de la casa sabor guayaba en ponche 355 ml.</p>
+                    <span>$54.00</span>
+                </article>
+            </div>
+        </div>
+
+        <div class="menu-section">
+            <h3>Especialidades con café</h3>
+            <div class="menu-grid">
+                <article>
+                    <h4>Expreso doble 4 oz</h4>
+                    <p>Café expreso doble de la casa 4 oz.</p>
+                    <span>$44.00</span>
+                </article>
+                <article>
+                    <h4>Café americano 355 ml</h4>
+                    <p>Café americano de la casa 355 ml.</p>
+                    <span>$35.00</span>
+                </article>
+                <article>
+                    <h4>Expreso 2 oz</h4>
+                    <p>Café expreso de la casa 2 oz.</p>
+                    <span>$31.00</span>
+                </article>
+                <article>
+                    <h4>Expreso cortado 4 oz</h4>
+                    <p>Café expreso cortado de la casa 4 oz.</p>
+                    <span>$35.00</span>
+                </article>
+                <article>
+                    <h4>Expreso turín 4 oz</h4>
+                    <p>Café expreso turín de la casa 4 oz.</p>
+                    <span>$44.00</span>
+                </article>
+                <article>
+                    <h4>Expreso doble cortado 4 oz</h4>
+                    <p>Café expreso doble cortado de la casa 4 oz.</p>
+                    <span>$48.00</span>
+                </article>
+                <article>
+                    <h4>Flat white 8 oz</h4>
+                    <p>Café flat white de la casa 8 oz.</p>
+                    <span>$56.00</span>
+                </article>
+                <article>
+                    <h4>Café moca 355 ml</h4>
+                    <p>Café moca de la casa 355 ml.</p>
+                    <span>$69.00</span>
+                </article>
+                <article>
+                    <h4>Capuchino crema irlandesa 355 ml</h4>
+                    <p>Capuchino con crema irlandesa 355 ml.</p>
+                    <span>$75.00</span>
+                </article>
+                <article>
+                    <h4>Capuchino de cajeta 355 ml</h4>
+                    <p>Capuchino con cajeta 355 ml.</p>
+                    <span>$75.00</span>
+                </article>
+                <article>
+                    <h4>Dirty chai 355 ml</h4>
+                    <p>Bebida dirty chai de la casa 355 ml.</p>
+                    <span>$88.00</span>
+                </article>
+                <article>
+                    <h4>Café moca blanco 355 ml</h4>
+                    <p>Café moca blanco de la casa 355 ml.</p>
+                    <span>$69.00</span>
+                </article>
+                <article>
+                    <h4>Capuchino de rompope 355 ml</h4>
+                    <p>Capuchino de rompope 355 ml.</p>
+                    <span>$81.00</span>
+                </article>
+                <article>
+                    <h4>Capuchino clásico 355 ml</h4>
+                    <p>Capuchino clásico de la casa 355 ml.</p>
+                    <span>$60.00</span>
+                </article>
+                <article>
+                    <h4>Capuchino de avellana 355 ml</h4>
+                    <p>Capuchino sabor avellana 355 ml.</p>
+                    <span>$75.00</span>
+                </article>
+                <article>
+                    <h4>Capuchino macadamia 355 ml</h4>
+                    <p>Capuchino con nuez de macadamia 355 ml.</p>
+                    <span>$75.00</span>
+                </article>
+                <article>
+                    <h4>Capuchino de canela 355 ml</h4>
+                    <p>Capuchino de canela 355 ml.</p>
+                    <span>$75.00</span>
+                </article>
+                <article>
+                    <h4>Capuchino malvavisco tostado 355 ml</h4>
+                    <p>Capuchino con malvavisco tostado 355 ml.</p>
+                    <span>$75.00</span>
+                </article>
+                <article>
+                    <h4>Capuchino de vainilla francesa 355 ml</h4>
+                    <p>Capuchino con vainilla francesa 355 ml.</p>
+                    <span>$75.00</span>
+                </article>
+                <article>
+                    <h4>Capuchino de caramelo 355 ml</h4>
+                    <p>Capuchino con caramelo 355 ml.</p>
+                    <span>$75.00</span>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="combi" class="combi-story">
+        <div>
+            <h2>Nuestra combi es el corazón del barrio</h2>
+            <p>Nos estacionamos cerca del parque con una combi clásica color crema y café. Abrimos la puerta lateral, sacamos la barra y te servimos al momento. Todo está pensado para compartir y hacer comunidad.</p>
+            <ul class="checklist">
+                <li>Sonido suave con vinilos de bolero y jazz.</li>
+                <li>Barra de servicio con vista a la calle.</li>
+                <li>Pagos en efectivo, tarjeta y QR.</li>
+            </ul>
+        </div>
+        <div class="combi-card">
+            <h3>Ruta de hoy</h3>
+            <p><strong>Parque Central</strong> · 8:00 - 12:00</p>
+            <p><strong>Mercado Norte</strong> · 12:30 - 16:00</p>
+            <p><strong>Plaza del Barrio</strong> · 16:30 - 19:00</p>
+            <a class="btn-outline" href="#horarios">Ver horarios</a>
+        </div>
+    </section>
+
+    <section id="horarios" class="hours">
+        <div class="section-heading">
+            <h2>Horarios y ubicación</h2>
+            <p>Horarios de apertura y cierre · Órale un café, Avenida Hidalgo, Centro, Apizaco, Tlaxcala, México.</p>
+        </div>
+        <div class="hours-grid">
+            <div>
+                <h4>Lunes</h4>
+                <p>07:30 - 21:30</p>
+            </div>
+            <div>
+                <h4>Martes</h4>
+                <p>07:30 - 21:30</p>
+            </div>
+            <div>
+                <h4>Miércoles</h4>
+                <p>07:30 - 21:30</p>
+            </div>
+            <div>
+                <h4>Jueves</h4>
+                <p>Cerrado</p>
+            </div>
+            <div>
+                <h4>Viernes</h4>
+                <p>07:30 - 21:30</p>
+            </div>
+            <div>
+                <h4>Sábado</h4>
+                <p>07:30 - 21:30</p>
+            </div>
+            <div>
+                <h4>Domingo</h4>
+                <p>18:00 - 21:30</p>
+            </div>
+        </div>
+        <div class="hours-map">
+            <div class="map-card">
+                <h4>Dirección</h4>
+                <p>Órale un café, Avenida Hidalgo, Centro, Apizaco, Tlaxcala, México.</p>
+                <p>Referencia rápida para clientes y entregas.</p>
+            </div>
+            <div class="map-embed">
+                <iframe
+                    title="Ubicación Órale un café"
+                    src="https://www.google.com/maps?q=Órale%20un%20café,%20Avenida%20Hidalgo,%20Centro,%20Apizaco,%20Tlaxcala,%20México&output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    </section>
+</main>
+{% endblock %}

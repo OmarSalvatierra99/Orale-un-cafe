@@ -1,0 +1,82 @@
+{% extends 'base.html' %}
+
+{% block title %}Panel · Orale un Café{% endblock %}
+
+{% block content %}
+<main class="panel">
+    <section class="panel-header">
+        <div>
+            <p class="eyebrow">Panel interno</p>
+            <h1>Hola, {{ user }}. Gestiona ventas e inventario.</h1>
+            <p>Registra salidas de producto, ventas del día y el corte de caja en un solo lugar.</p>
+        </div>
+        <a class="btn-outline" href="{{ url_for('logout') }}">Cerrar sesión</a>
+    </section>
+
+    <section class="panel-grid">
+        <article class="panel-card">
+            <h2>Inventario rápido</h2>
+            <p>Agrega insumos o descuenta por venta.</p>
+            <form class="inline-form" data-form="inventory">
+                <input type="text" name="item" placeholder="Producto" required>
+                <input type="number" name="price" placeholder="Precio $" min="1" step="0.01" required>
+                <input type="number" name="qty" placeholder="Cantidad" min="1" required>
+                <select name="type" required>
+                    <option value="Salida">Salida</option>
+                    <option value="Entrada">Entrada</option>
+                    <option value="Ajuste">Ajuste</option>
+                </select>
+                <button type="submit" class="btn-primary">Registrar</button>
+            </form>
+            <div class="table inventory" data-table="inventory">
+                <div class="table-row table-head">
+                    <span>Producto</span>
+                    <span>Precio</span>
+                    <span>Cantidad</span>
+                    <span>Tipo</span>
+                </div>
+            </div>
+        </article>
+
+        <article class="panel-card">
+            <h2>Ventas del día</h2>
+            <p>Registra cada venta para controlar el flujo.</p>
+            <form class="inline-form" data-form="sales">
+                <input type="text" name="product" placeholder="Producto" required>
+                <input type="number" name="total" placeholder="Total $" min="1" required>
+                <button type="submit" class="btn-primary">Agregar venta</button>
+            </form>
+            <div class="table" data-table="sales">
+                <div class="table-row table-head">
+                    <span>Producto</span>
+                    <span>Total</span>
+                    <span>Hora</span>
+                </div>
+            </div>
+        </article>
+
+        <article class="panel-card">
+            <h2>Corte de caja</h2>
+            <p>Resumen automático con totales del día.</p>
+            <div class="kpi-grid">
+                <div>
+                    <span>Total ventas</span>
+                    <strong id="kpi-sales">$0</strong>
+                </div>
+                <div>
+                    <span>Entradas</span>
+                    <strong id="kpi-count">0</strong>
+                </div>
+                <div>
+                    <span>Ticket promedio</span>
+                    <strong id="kpi-average">$0</strong>
+                </div>
+            </div>
+            <div class="cash-actions">
+                <button class="btn-outline" id="reset-day">Cerrar día</button>
+                <small>Esto limpia el registro local de ventas.</small>
+            </div>
+        </article>
+    </section>
+</main>
+{% endblock %}
